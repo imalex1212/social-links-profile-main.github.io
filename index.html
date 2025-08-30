@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-- displays site properly based on user's device -->
+
+  <link rel="icon" type="image/png" sizes="32x32" href="./assets/images/favicon-32x32.png">
+
+  <title>Frontend Mentor | Social links profile</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+
+
+  <!-- Feel free to remove these styles or customise in your own stylesheet 👍 -->
+  <style>
+    .attribution {
+      font-size: 11px;
+      text-align: center;
+    }
+
+    .attribution a {
+      color: hsl(228, 45%, 44%);
+    }
+    .social-btn:not(:hover) {
+    transition-delay: 0.15s;
+  }
+  </style>
+</head>
+
+<body>
+
+
+
+  <main class="bg-gray-900 min-h-screen flex items-center justify-center">
+    <section class="bg-gray-800 p-10 rounded-lg ">
+      <div class="flex items-center justify-center flex-col space-y-6">
+        <!-- Profile pic -->
+        <img src="assets/images/avatar-jessica.jpeg" class="w-[88px] h-[88px] rounded-full">
+        <!-- name - location -->
+        <div class="text-center">
+          <span class="text-white text-2xl font-bold">Jessica Randall</span>
+          <p class="text-green-300/90 text-sm font-semibold">London, United Kingdom</p>
+        </div>
+        <!-- bio -->
+        <p class="text-white leading-relaxed">"Front-end developer and avid reader."</p>
+        <!-- link -->
+        <div class="flex items-center  w-full flex-col space-y-4 ">
+          <a href="#" class="social-btn w-full py-2 font-bold text-white bg-gray-700 rounded-lg text-center cursor-pointer
+                     hover:text-black hover:bg-green-400/90 transition-colors duration-500 ease-out">
+            GitHub
+          </a>
+          <a href="#" class="social-btn w-full py-2 font-bold text-white bg-gray-700 rounded-lg text-center cursor-pointer
+                     hover:text-black hover:bg-green-400/90 transition-colors duration-500 ease-out">
+            Frontend Mentor
+          </a>
+          <a href="#" class="social-btn w-full py-2 font-bold text-white bg-gray-700 rounded-lg text-center cursor-pointer
+                     hover:text-black hover:bg-green-400/90 transition-colors duration-500 ease-out">
+            LinkedIn
+          </a>
+          <a href="#" class="social-btn w-full py-2 font-bold text-white bg-gray-700 rounded-lg text-center cursor-pointer
+                     hover:text-black hover:bg-green-400/90 transition-colors duration-500 ease-out">
+            Twitter
+          </a>
+          <a href="#" class="social-btn w-full py-2 font-bold text-white bg-gray-700 rounded-lg text-center cursor-pointer
+                     hover:text-black hover:bg-green-400/90 transition-colors duration-500 ease-out">
+            Instagram
+          </a>
+        </div>
+      </div>
+
+    </section>
+  </main>
+</body>
+
+</html>
